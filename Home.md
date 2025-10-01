@@ -1,5 +1,7 @@
 # Bienvenido a mi wiki de ejemplo!
 
+![logo_github](https://static.wikia.nocookie.net/windows/images/0/01/GitHub_logo_2013.png/revision/latest/thumbnail/width/360/height/450?cb=20231201024220)
+
  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque vitae dictum turpis. Morbi egestas malesuada sem. Nulla facilisi. Fusce vel libero in urna laoreet cursus vel eget lectus. Donec tempus, sem ut tincidunt aliquam, mauris tortor dictum libero, eu mattis turpis turpis at turpis. In at erat sodales, vestibulum dui nec, volutpat ipsum. Sed vehicula hendrerit velit quis dapibus. Maecenas ac purus porta, placerat dolor a, congue nibh. Nam aliquet felis eget nibh blandit, sed interdum felis rutrum. Mauris sodales tortor quis consectetur dignissim. Suspendisse ornare a dui ac ultrices. Nam eget dictum est. Integer mi diam, placerat id dictum vehicula, accumsan eget quam. Nunc tempor condimentum justo eu condimentum. Phasellus consectetur porttitor nisi a vehicula.
 
 
